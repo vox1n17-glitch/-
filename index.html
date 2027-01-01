@@ -51,70 +51,80 @@ p{margin:12px 0}
 .bar{width:200px;height:3px;background:#fff2}.bar::after{content:'';display:block;height:100%;background:var(--pink);animation:bar 2s forwards}@keyframes bar{from{width:0}to{width:100%}}
 #open{opacity:0;animation:fade 1s 2s reverse,show 0s 2s forwards}@keyframes show{to{opacity:1}}
 .calm .spot,.calm .cat,.calm .cat *,.calm .big::after{animation:none!important}.calm .r{opacity:1;transform:none}.calm .cat i{display:none}
+.one:hover{transform:none}.one b{color:var(--gold);font-size:1.15em}
+.letter p,.letter .sign{margin:0;line-height:36px}.letter p{text-indent:1.2em}
+.ph{display:flex;flex-wrap:wrap;justify-content:center;gap:16px;margin:14px 0 30px}
+figure{width:210px;background:#fbf0e4;color:#3b1119;padding:10px;border-radius:6px;box-shadow:0 12px 30px #000a;transform:rotate(-2deg);transition:.4s;text-align:center}
+figure:nth-child(2){transform:rotate(2deg)}figure:hover{transform:scale(1.05)}
+figure img{width:100%;height:250px;object-fit:cover;cursor:pointer}figcaption{font:22px/1.3 'Marck Script',cursive}
+#lb{position:fixed;inset:0;z-index:15;background:#000e;display:none;place-items:center}#lb.on{display:grid}#lb img{max-width:94vw;max-height:90vh}
 </style></head><body>
 <div id="load"><span>❤</span><div class="bar"></div><button id="open">Открыть ❤️</button></div>
 <div class="spot" style="top:-10vh;left:-10vw"></div><div class="spot" style="bottom:-15vh;right:10vw;animation-delay:-9s"></div>
 <canvas id="fx"></canvas><div id="veil"></div>
-<nav><button class="tab act">Главная</button><button class="tab">Немного о тебе</button><button class="tab">Моё отношение к тебе</button><button class="tab">Немного мыслей</button><button class="tab">Нечто милое ❤️</button></nav>
+<nav><button class="tab act">Главная</button><button class="tab">Немного о тебе</button><button class="tab">Моё отношение к тебе</button><button class="tab">Немного мыслей</button><button class="tab">Немного милоты</button><button class="tab">Воспоминания</button></nav>
 <main>
 <section id="s0" class="on">
 <div id="type">
 <p>Привет, коть ❤️</p>
-<p>Я тут немного накидал, что мог. Надеюсь, тебе понравится.</p>
-<p>Это не идеально, возможно, даже немного плохо, но я действительно старался сделать что-то приятное для тебя.</p>
-<p>Вообще, я хотел сказать тебе огромное спасибо за этот год. Ты стала очень нужным мне человеком за такое короткое время.</p>
-<p>Пасибки тебе, солнце моё ❤️</p>
+<p>Если ты видишь это, то я продолжил начатую работу.</p>
+<p>Так вот, вкратце объясню, что и как будет.</p>
+<p>Вкладка «Главная» — это та, где ты сейчас читаешь, тут мини-вступление. Вкладка «Немного о тебе» — там я буду говорить, как я вижу каждую часть тебя. «Моё отношение к тебе» — ну это само за себя говорит. «Немного мыслей» — тут я напишу всё, что хотел сказать с начала общения. «Немного милоты» — ну тоже само за себя говорит.</p>
+<p>Спасибо, что ценишь мой труд, мне очень приятно, и это даёт мотивацию делать и продолжать дальше, и пробовать новое.</p>
+<p>Ну ладно, задерживать не буду, переходи на следующую вкладку.</p>
 </div>
 <div class="extra">✦ ❤ ✦
 <div class="cat"><i style="left:0">♥</i><i style="right:0;animation-delay:1s">♥</i><i style="left:60px;animation-delay:2s">♥</i>
 <svg viewBox="0 0 120 110" fill="#f6d5c4"><path class="tail" d="M85 90Q120 90 108 55" stroke="#f6d5c4" stroke-width="9" fill="none" stroke-linecap="round"/><ellipse cx="60" cy="80" rx="32" ry="26"/><path d="M32 40L30 8L54 22ZM88 40L90 8L66 22Z"/><circle cx="60" cy="42" r="30"/><g fill="#3b1119"><ellipse class="eye" cx="49" cy="40" rx="4" ry="6"/><ellipse class="eye" cx="71" cy="40" rx="4" ry="6"/></g><path d="M55 50h10l-5 6Z" fill="#d3566f"/></svg></div>
 </div></section>
 
-<section id="s1"><h2>Немного о тебе</h2>
-<div class="card"><p class="r">Знаешь, может, я не первый, кто говорит тебе подобные вещи, и, возможно, могу сказать что-то лишнее, но это будет чистая правда. Именно так я тебя вижу.</p><p class="r">Так вот, для меня ты просто шикарная, честно, коть.</p></div>
-<div class="card"><h3>Твоя доброта</h3><p class="r">Ты милая, добрая, заботливая. Не из тех, кто делает что-то просто для приличия или потому, что так нужно. Ты делаешь это искренне и по-настоящему. Ну, лично я именно так это чувствую.</p></div>
-<div class="card"><h3>С тобой комфортно</h3><p class="r">С тобой очень комфортно и приятно общаться. Можно просто разговаривать обо всём, не задумываясь о том, как правильно что-то сказать.</p></div>
-<div class="card"><h3>Твоя красота</h3><p class="r">Ну, про твою внешность я уже говорил, но скажу ещё.</p><p class="r">Ты пиздец какая красотка, правда. У тебя очень милые черты лица, красивые и выразительные глаза, губки, носик — всё гармонично и очень красиво.</p><p class="r">Немного затрону тему фигуры, ведь я тоже видел тебя. И хочу сказать, что мне ты очень нравишься. Не нужно искать в себе какие-то недостатки или думать, что с тобой что-то не так.</p></div>
-<div class="card"><h3>Просто знай</h3><p class="r">Для меня ты красивая именно такая, какая есть.</p><p class="r">И я не говорю это просто ради комплимента. Я действительно так считаю.</p></div></section>
+<section id="s1"><h2>Немного о тебе</h2><div class="card one">
+<p class="r">Ну что ж, красиво писать не умею, ну надеюсь, не будет нужно — ты всё прочитаешь, и тебе понравится.</p>
+<p class="r"><b>Какая ты</b> — ты для меня не простым человеком стала. За это время прошло по факту всего 5 дней получается, или 6, и за это время я понял, что есть ещё такие люди, как ты: честные, искренние и настоящие. Ты не прикидываешься, не строишь из себя не пойми кого, ты такая, какая ты есть.</p>
+<p class="r"><b>Твоя внешность</b> — я не перестану говорить это: у тебя всё шикарно. Красивые формы лица, милые черты лица, всё так гармонирует и сочетается — не описать словами.</p>
+<p class="r"><b>Твои глазки</b> — это как отдельный мир, где всё, как ты хочешь, как тебе нравится, и всё там хорошо. В них посмотришь, и они затягивают, как зыбучие пески. Но из тех охота выбраться, а из твоих глаз — нет, охота полностью-полностью погружаться туда.</p>
+</div></section>
 
 <section id="s2"><h2>Моё отношение к тебе</h2><div class="card">
-<p class="r">Коть, давай теперь пару слов о моём отношении к тебе.</p>
-<p class="r">Много и красиво говорить я не умею, поэтому скажу так, как умею.</p>
-<p class="r">Не буду скрывать и отрицать, что у меня тоже есть симпатия к тебе. И, наверное, даже больше, чем просто к подруге.</p>
-<p class="r big">Да, скажу прямо: люблю тебя, коть.</p>
-<p class="r">Но давай дождёмся нашей встречи, а там уже решим, что и как будет дальше.</p>
-<p class="r">И это совершенно не означает, что я ничего не чувствую или что мои слова ничего не значат.</p>
-<p class="r">Нет, солнце моё, я действительно испытываю к тебе чувства.</p>
-<p class="r">Просто для меня важно встретиться с тобой вживую, посидеть вместе, поговорить, посмотреть друг другу в глаза.</p>
-<p class="r">А там уже всё станет понятнее.</p>
-<p class="r">Не хочу торопить события. Хочу, чтобы всё происходило искренне и по-настоящему.</p>
-<p class="r">А пока просто знай, что ты мне очень дорога ❤️</p></div></section>
+<p class="r">С первого дня общения я не думал, что у нас так всё быстро закрутится. А началось всё с того, что я тебя добавил в группу, и ты написала мне в лс, да не просто так, причина была, ну это не важно.</p>
+<p class="r">За такое время ты успела стать знакомой, потом подругой, потом лп, а потом уже и больше, чем подругой.</p>
+<p class="r">Я не скрываю свои чувства к тебе, да я думаю, ты сама это видишь. И спроси типа «любишь?» —</p>
+<p class="r big">я отвечу «да» без раздумий.</p>
+<p class="r">Скажу как есть, потому что, ну, если это правда так и есть, зачем скрывать.</p>
+<p class="r">Щас ты спросишь: раз любишь, почему мы не в отношениях? Мне важно встретиться с человеком в реале, увидеть его, провести время с ним. Знаешь, по опыту: по переписке у нас очень много совместных интересов и сходств, а в реале мы будем два разных человека. Ну и расстояние немного напрягает. Это не значит, что не люблю. Ну, я надеюсь, ты поняла ход моих мыслей, коть.</p>
+<p class="r">А пока просто знай, что ты мне очень дорога ❤️</p>
+</div></section>
 
-<section id="s3"><h2>Немного мыслей</h2><div class="letter">
-<p class="r">Коть, мы с тобой начали общаться не так давно, но за это время ты смогла залезть мне в сердце и стать действительно важным человеком.</p>
-<p class="r">Я очень благодарен прошлому году за то, что он подарил мне тебя.</p>
-<p class="r">Это как новогодний подарок, так сказать, от самой вселенной.</p>
-<p class="r">Она просто взяла и подарила мне тебя.</p>
-<p class="r">И знаешь, я действительно рад, что всё так получилось.</p>
-<p class="r">Спасибо тебе за то, что терпишь меня, любишь и ха́ваешь мою ебатню, когда я начинаю нести какую-нибудь фигню.</p>
-<p class="r">Спасибо за наши разговоры, за внимание, за заботу и за то, что ты просто есть в моей жизни.</p>
-<p class="r">Возможно, я не всегда умею правильно выражать свои мысли, но это не отменяет того, насколько я ценю тебя.</p>
-<p class="r">Надеюсь, впереди у нас будет ещё много приятных моментов, разговоров, улыбок и воспоминаний ❤️</p>
-<div class="r sign">С теплом для тебя ❤️</div></div></section>
+<section id="s3"><h2>Немного мыслей</h2><div class="letter r">
+<p>Ну, теперь немного мыслей. Коть, ты ж помнишь, как мы начали общаться? Помнишь первое проявление эмоций, первый милый тикток? Как поставили парную аву?</p>
+<p>Я уверен, ты тоже всё помнишь. Это, ну, надо было накинуть такие мысли, чтобы был вайб.</p>
+<p>В основном я всё сказал в прошлых вкладках, давай тут всё, что и там, ну вкратце: у тебя шикарная внешность, шикарная фигура, люблю тебя, коть.</p>
+<p>Блин, я никак не могу забыть фотку с сердечком, это такой вайб, ну не могу, честно, мне очень нравится.</p>
+<p>Ну вроде всё )</p>
+<div class="sign">С теплом для тебя ❤️</div></div></section>
 
-<section id="s4"><h2>Нечто милое ❤️</h2><canvas id="big"></canvas><p><small>Сердце можно крутить пальцем или мышкой. А на маленькие — нажимать.</small></p>
+<section id="s4"><h2>Немного милоты</h2><canvas id="big"></canvas><p><small>Сердце можно крутить пальцем или мышкой. А на маленькие — нажимать.</small></p>
 <div class="hearts"><canvas class="m"></canvas><canvas class="m"></canvas><canvas class="m"></canvas><canvas class="m"></canvas></div>
 <div id="end"><p class="big" style="font-size:38px">Просто хотел оставить тебе немного тепла ❤️</p><p>Ты действительно особенный человек.</p></div></section>
+<section id="s5"><h2>Воспоминания</h2>
+<h3>Ты</h3><div class="ph"><figure><img src="foto/ona1.jpg" alt="положи foto/ona1.jpg"><figcaption>сердечко</figcaption></figure>
+<figure><img src="foto/ona2.jpg" alt="положи foto/ona2.jpg"><figcaption>ляшки вкусняшки (хочу жмякнуть ну и сердечко тоже бы хотел )</figcaption></figure>
+<figure><img src="foto/ona3.jpg" alt="положи foto/ona3.jpg"><figcaption>бл как описать та её ну пусть будут сиси</figcaption></figure>
+</div><h3>Я</h3><div class="ph"><figure><img src="foto/ya1.jpg" alt="положи foto/ya1.jpg"><figcaption>тут я в кепочке и усиках</figcaption></figure>
+<figure><img src="foto/ya2.jpg" alt="положи foto/ya2.jpg"><figcaption>фотки с полотенцем</figcaption></figure>
+<figure><img src="foto/ya3.jpg" alt="положи foto/ya3.jpg"><figcaption>фоточка уже в одежде хехех</figcaption></figure>
+</div></section>
+<div id="lb"><img alt=""></div>
 <p style="text-align:center;margin-top:30px"><button id="home">⌂ На главную</button></p>
 </main>
-<div id="player"><button id="play" aria-label="Играть или пауза">▶</button><div class="eq"><b></b><b></b><b></b></div><span id="track">Гуф — «Письмо домой»</span><input id="vol" type="range" min="0" max="1" step=".01" value=".5" aria-label="Громкость"><label title="Выбрать аудиофайл">📁<input id="file" type="file" accept="audio/*" hidden></label><button id="calm">✨ эффекты</button><audio id="au" loop preload="auto"></audio></div>
+<div id="player"><button id="play" aria-label="Играть или пауза">▶</button><div class="eq"><b></b><b></b><b></b></div><span id="track">Miyagi — «По уши в тебя влюблён»</span><input id="vol" type="range" min="0" max="1" step=".01" value=".5" aria-label="Громкость"><button id="calm">✨ эффекты</button><audio id="au" loop preload="auto"></audio></div>
 <script>
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],rnd=(a,b)=>a+Math.random()*(b-a),sleep=t=>new Promise(r=>setTimeout(r,t));
 const cv=$('#fx'),g=cv.getContext('2d'),big=$('#big'),minis=$$('.m'),small=innerWidth<700;
 let W,H,tab=0,calm=false,mx=0,my=0,t0=0,angle=0,drag=null,timers=[],F=[];
 function fit(c){const d=Math.min(devicePixelRatio||1,2),w=c.clientWidth,h=c.clientHeight,x=c.getContext('2d');if(c.width!=Math.round(w*d)||c.height!=Math.round(h*d)){c.width=w*d;c.height=h*d}x.setTransform(d,0,0,d,0,0);x.clearRect(0,0,w,h);return[x,w,h]}
 // фон: у каждой вкладки свои частицы
-const TH=[['♥','#ff6f91',-1],['✦','#e8c47a',-.4],['●','#ff3355',-.5],['✿','#f3a6b8',.8],['✧','#fff1d6',-.2]];
+const TH=[['♥','#ff6f91',-1],['✦','#e8c47a',-.4],['●','#ff3355',-.5],['✿','#f3a6b8',.8],['✧','#fff1d6',-.2],['♡','#ffb3c6',-.6]];
 const B=Array.from({length:small?30:65},()=>({x:Math.random(),y:Math.random(),z:rnd(.3,1),s:rnd(9,24)}));
 function burst(x,y,n=30){if(calm)return;for(let i=0;i<n;i++)F.push({x,y,vx:rnd(-3,3),vy:rnd(-4,2),l:1,s:rnd(9,20),c:Math.random()<.7?'#ff4d75':'#e8c47a'})}
 // большое 3D-сердце
@@ -144,9 +154,8 @@ const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return
 $$('.r').forEach((e,i)=>{e.style.transitionDelay=(i%6)*.2+'s';io.observe(e)});
 const au=$('#au'),pl=$('#player'),play=()=>au.play().catch(()=>{});
 au.onplay=()=>{pl.classList.add('playing');$('#play').textContent='⏸'};au.onpause=()=>{pl.classList.remove('playing');$('#play').textContent='▶'};
-au.onerror=()=>$('#track').textContent='Добавь song.mp3 → 📁';au.volume=.5;au.src='song.mp3';
+au.onerror=()=>$('#track').textContent='Нет файла song.mp3';au.volume=.5;au.src='song.mp3';
 $('#play').onclick=()=>au.paused?play():au.pause();$('#vol').oninput=e=>au.volume=e.target.value;
-$('#file').onchange=e=>{const f=e.target.files[0];if(f){au.src=URL.createObjectURL(f);$('#track').textContent='Гуф — «Письмо домой»';play()}};
 $('#calm').onclick=()=>{calm=!calm;F=[];document.body.classList.toggle('calm',calm);$('#calm').textContent=calm?'✨ выкл':'✨ эффекты'};
 const ps=$$('#type p');let skip=false;
 async function type(){const full=ps.map(p=>p.textContent);ps.forEach(p=>{p.style.minHeight=p.offsetHeight+'px';p.textContent=''});
@@ -157,5 +166,6 @@ big.onpointerdown=e=>drag=e.clientX;addEventListener('pointerup',()=>drag=null);
 addEventListener('pointermove',e=>{mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5;if(drag!==null){angle+=(e.clientX-drag)/90;drag=e.clientX}
 if(!calm&&e.pointerType=='mouse'&&Math.random()<.35)F.push({x:e.clientX,y:e.clientY,vx:rnd(-.5,.5),vy:0,l:.6,s:16,c:'#ffb3c6'})});
 minis.forEach(c=>c.onclick=()=>{c.hit=1;const r=c.getBoundingClientRect();burst(r.left+75,r.top+75,35)});
+$$('figure img').forEach(i=>i.onclick=()=>{$('#lb img').src=i.src;$('#lb').classList.add('on')});$('#lb').onclick=()=>$('#lb').classList.remove('on');
 requestAnimationFrame(loop);
 </script></body></html>
