@@ -1,0 +1,171 @@
+<!DOCTYPE html><html lang="ru"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Для тебя ❤️</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=Marck+Script&display=swap" rel="stylesheet">
+<style>
+:root{--red:#d31336;--pink:#ffb3c6;--gold:#e8c47a}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:radial-gradient(ellipse at 50% 0,#4a0a1c,#1c050d 55%,#090205) fixed;color:#fff6f4;font:500 21px/1.65 'Cormorant Garamond',serif;min-height:100vh;overflow-x:hidden}
+h1,h2,h3{font-family:'Marck Script',cursive;font-weight:400;text-align:center;color:var(--pink);text-shadow:0 0 22px #ff3d6e99}
+h2{font-size:clamp(34px,7vw,54px);margin:20px 0}h3{color:var(--gold);font-size:30px}
+button{font:inherit;color:inherit;background:#ffffff10;border:1px solid #ffb3c644;border-radius:30px;padding:4px 16px;cursor:pointer;transition:.3s}
+button:hover,button.act{background:var(--red);box-shadow:0 0 20px #d31336aa}
+#fx{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:5}
+.spot{position:fixed;width:45vmax;height:45vmax;border-radius:50%;background:radial-gradient(#d3133640,transparent 65%);z-index:-1;animation:drift 18s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translate(35vw,30vh) scale(1.3)}}
+nav{position:sticky;top:0;z-index:8;display:flex;flex-wrap:wrap;justify-content:center;gap:6px;padding:10px;background:#12030899;backdrop-filter:blur(10px);font-size:18px}
+main{max-width:760px;margin:auto;padding:10px 18px 190px}
+section{display:none}section.on{display:block;animation:up .9s}
+#s1.on{animation-name:side}#s2.on{animation-name:zoom}#s3.on{animation-name:flip}#s4.on{animation-name:fade}
+@keyframes up{from{opacity:0;transform:translateY(40px)}}@keyframes side{from{opacity:0;transform:translateX(70px)}}
+@keyframes zoom{from{opacity:0;transform:scale(.85);filter:blur(12px)}}@keyframes flip{from{opacity:0;transform:perspective(900px) rotateX(20deg)}}@keyframes fade{from{opacity:0}}
+.card{background:#ffffff0b;border:1px solid #ffb3c62e;border-radius:24px;padding:22px 26px;margin:20px 0;box-shadow:0 10px 35px #0008;backdrop-filter:blur(6px);transition:.4s}
+.card:hover{transform:translateY(-7px) scale(1.02);box-shadow:0 14px 45px #d3133666;border-color:var(--pink)}
+p{margin:12px 0}
+.r{opacity:0;transform:translateY(18px);transition:opacity 1s,transform 1s}.r.v{opacity:1;transform:none}
+.big{font:400 clamp(34px,7vw,52px)/1.3 'Marck Script',cursive;text-align:center;color:#ff5c7f;text-shadow:0 0 30px #ff1f4f;margin:30px 0}
+.big.v::after{content:'❤';display:block;font-size:90px;animation:beat 1.2s infinite}
+@keyframes beat{15%,45%{transform:scale(1.2)}30%{transform:scale(1)}}
+#type{text-align:center;font-size:23px;text-shadow:0 0 12px #ff8fab66;padding-top:20px}
+#type p:first-child{font:400 clamp(40px,9vw,64px) 'Marck Script',cursive;color:var(--pink)}
+.cur::after{content:'|';color:var(--pink);animation:blink .7s steps(1) infinite}@keyframes blink{50%{opacity:0}}
+.extra{opacity:0;transition:1.5s;text-align:center}.done .extra{opacity:1}
+.cat{position:relative;width:140px;margin:10px auto;animation:walk 14s ease-in-out infinite alternate}
+@keyframes walk{from{transform:translateX(-90px)}to{transform:translateX(90px)}}
+.tail{transform-origin:88px 88px;animation:wag 1.4s ease-in-out infinite alternate}@keyframes wag{from{transform:rotate(-14deg)}to{transform:rotate(18deg)}}
+.eye{transform-origin:center;transform-box:fill-box;animation:eye 4s infinite}@keyframes eye{95%{transform:scaleY(.1)}}
+.cat i{position:absolute;top:10px;color:#ff5c7f;font-style:normal;animation:rise 3s infinite;opacity:0}
+@keyframes rise{20%{opacity:1}to{transform:translateY(-60px);opacity:0}}
+.letter{background:repeating-linear-gradient(#f8ecdc 0 35px,#d9b9a8 35px 36px);color:#3b1119;line-height:36px;font-style:italic;border-radius:6px;padding:36px 28px;box-shadow:0 20px 60px #000c,inset 0 0 40px #a8735544;transform:rotate(-.6deg)}
+.letter p{margin:0 0 36px}.sign{text-align:right;font:400 30px 'Marck Script',cursive;color:#a80f2c}
+#s4{text-align:center}#big{width:100%;height:58vh;touch-action:pan-y;cursor:grab}
+#veil{position:fixed;inset:0;background:#000;z-index:4;pointer-events:none;opacity:0}#veil.go{animation:veil 2.5s}@keyframes veil{30%{opacity:.9}}
+.hearts{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
+.m{width:150px;height:150px;cursor:pointer;opacity:0;transform:scale(.3) rotate(-25deg);transition:1s}.m.v,#end.v{opacity:1;transform:none}
+#end{opacity:0;transition:2s}
+#player{position:fixed;z-index:9;left:50%;bottom:10px;transform:translateX(-50%);width:min(440px,95vw);display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px;padding:8px 12px;border-radius:22px;background:#21060fe6;border:1px solid #e8c47a55;font-size:17px;line-height:1.3}
+#player input[type=range]{width:90px;accent-color:var(--red)}
+.eq{display:flex;gap:2px;height:18px;align-items:flex-end}.eq b{width:3px;height:4px;background:var(--gold)}
+.playing .eq b{animation:eq .7s ease-in-out infinite alternate}.eq b:nth-child(2){animation-delay:.25s!important}.eq b:nth-child(3){animation-delay:.5s!important}@keyframes eq{to{height:18px}}
+#load{position:fixed;inset:0;z-index:20;display:grid;place-content:center;justify-items:center;gap:20px;background:#0d0206;transition:1s}#load.out{opacity:0;visibility:hidden}
+#load span{font-size:80px;color:var(--red);animation:beat 1.2s infinite}
+.bar{width:200px;height:3px;background:#fff2}.bar::after{content:'';display:block;height:100%;background:var(--pink);animation:bar 2s forwards}@keyframes bar{from{width:0}to{width:100%}}
+#open{opacity:0;animation:fade 1s 2s reverse,show 0s 2s forwards}@keyframes show{to{opacity:1}}
+.calm .spot,.calm .cat,.calm .cat *,.calm .big::after{animation:none!important}.calm .r{opacity:1;transform:none}.calm .cat i{display:none}
+.one:hover{transform:none}.one b{color:var(--gold);font-size:1.15em}
+.letter p,.letter .sign{margin:0;line-height:36px}.letter p{text-indent:1.2em}
+.ph{display:flex;flex-wrap:wrap;justify-content:center;gap:16px;margin:14px 0 30px}
+figure{width:210px;background:#fbf0e4;color:#3b1119;padding:10px;border-radius:6px;box-shadow:0 12px 30px #000a;transform:rotate(-2deg);transition:.4s;text-align:center}
+figure:nth-child(2){transform:rotate(2deg)}figure:hover{transform:scale(1.05)}
+figure img{width:100%;height:250px;object-fit:cover;cursor:pointer}figcaption{font:22px/1.3 'Marck Script',cursive}
+#lb{position:fixed;inset:0;z-index:15;background:#000e;display:none;place-items:center}#lb.on{display:grid}#lb img{max-width:94vw;max-height:90vh}
+</style></head><body>
+<div id="load"><span>❤</span><div class="bar"></div><button id="open">Открыть ❤️</button></div>
+<div class="spot" style="top:-10vh;left:-10vw"></div><div class="spot" style="bottom:-15vh;right:10vw;animation-delay:-9s"></div>
+<canvas id="fx"></canvas><div id="veil"></div>
+<nav><button class="tab act">Главная</button><button class="tab">Немного о тебе</button><button class="tab">Моё отношение к тебе</button><button class="tab">Немного мыслей</button><button class="tab">Немного милоты</button><button class="tab">Воспоминания</button></nav>
+<main>
+<section id="s0" class="on">
+<div id="type">
+<p>Привет, коть ❤️</p>
+<p>Если ты видишь это, то я продолжил начатую работу.</p>
+<p>Так вот, вкратце объясню, что и как будет.</p>
+<p>Вкладка «Главная» — это та, где ты сейчас читаешь, тут мини-вступление. Вкладка «Немного о тебе» — там я буду говорить, как я вижу каждую часть тебя. «Моё отношение к тебе» — ну это само за себя говорит. «Немного мыслей» — тут я напишу всё, что хотел сказать с начала общения. «Немного милоты» — ну тоже само за себя говорит.</p>
+<p>Спасибо, что ценишь мой труд, мне очень приятно, и это даёт мотивацию делать и продолжать дальше, и пробовать новое.</p>
+<p>Ну ладно, задерживать не буду, переходи на следующую вкладку.</p>
+</div>
+<div class="extra">✦ ❤ ✦
+<div class="cat"><i style="left:0">♥</i><i style="right:0;animation-delay:1s">♥</i><i style="left:60px;animation-delay:2s">♥</i>
+<svg viewBox="0 0 120 110" fill="#f6d5c4"><path class="tail" d="M85 90Q120 90 108 55" stroke="#f6d5c4" stroke-width="9" fill="none" stroke-linecap="round"/><ellipse cx="60" cy="80" rx="32" ry="26"/><path d="M32 40L30 8L54 22ZM88 40L90 8L66 22Z"/><circle cx="60" cy="42" r="30"/><g fill="#3b1119"><ellipse class="eye" cx="49" cy="40" rx="4" ry="6"/><ellipse class="eye" cx="71" cy="40" rx="4" ry="6"/></g><path d="M55 50h10l-5 6Z" fill="#d3566f"/></svg></div>
+</div></section>
+
+<section id="s1"><h2>Немного о тебе</h2><div class="card one">
+<p class="r">Ну что ж, красиво писать не умею, ну надеюсь, не будет нужно — ты всё прочитаешь, и тебе понравится.</p>
+<p class="r"><b>Какая ты</b> — ты для меня не простым человеком стала. За это время прошло по факту всего 5 дней получается, или 6, и за это время я понял, что есть ещё такие люди, как ты: честные, искренние и настоящие. Ты не прикидываешься, не строишь из себя не пойми кого, ты такая, какая ты есть.</p>
+<p class="r"><b>Твоя внешность</b> — я не перестану говорить это: у тебя всё шикарно. Красивые формы лица, милые черты лица, всё так гармонирует и сочетается — не описать словами.</p>
+<p class="r"><b>Твои глазки</b> — это как отдельный мир, где всё, как ты хочешь, как тебе нравится, и всё там хорошо. В них посмотришь, и они затягивают, как зыбучие пески. Но из тех охота выбраться, а из твоих глаз — нет, охота полностью-полностью погружаться туда.</p>
+</div></section>
+
+<section id="s2"><h2>Моё отношение к тебе</h2><div class="card">
+<p class="r">С первого дня общения я не думал, что у нас так всё быстро закрутится. А началось всё с того, что я тебя добавил в группу, и ты написала мне в лс, да не просто так, причина была, ну это не важно.</p>
+<p class="r">За такое время ты успела стать знакомой, потом подругой, потом лп, а потом уже и больше, чем подругой.</p>
+<p class="r">Я не скрываю свои чувства к тебе, да я думаю, ты сама это видишь. И спроси типа «любишь?» —</p>
+<p class="r big">я отвечу «да» без раздумий.</p>
+<p class="r">Скажу как есть, потому что, ну, если это правда так и есть, зачем скрывать.</p>
+<p class="r">Щас ты спросишь: раз любишь, почему мы не в отношениях? Мне важно встретиться с человеком в реале, увидеть его, провести время с ним. Знаешь, по опыту: по переписке у нас очень много совместных интересов и сходств, а в реале мы будем два разных человека. Ну и расстояние немного напрягает. Это не значит, что не люблю. Ну, я надеюсь, ты поняла ход моих мыслей, коть.</p>
+<p class="r">А пока просто знай, что ты мне очень дорога ❤️</p>
+</div></section>
+
+<section id="s3"><h2>Немного мыслей</h2><div class="letter r">
+<p>Ну, теперь немного мыслей. Коть, ты ж помнишь, как мы начали общаться? Помнишь первое проявление эмоций, первый милый тикток? Как поставили парную аву?</p>
+<p>Я уверен, ты тоже всё помнишь. Это, ну, надо было накинуть такие мысли, чтобы был вайб.</p>
+<p>В основном я всё сказал в прошлых вкладках, давай тут всё, что и там, ну вкратце: у тебя шикарная внешность, шикарная фигура, люблю тебя, коть.</p>
+<p>Блин, я никак не могу забыть фотку с сердечком, это такой вайб, ну не могу, честно, мне очень нравится.</p>
+<p>Ну вроде всё )</p>
+<div class="sign">С теплом для тебя ❤️</div></div></section>
+
+<section id="s4"><h2>Немного милоты</h2><canvas id="big"></canvas><p><small>Сердце можно крутить пальцем или мышкой. А на маленькие — нажимать.</small></p>
+<div class="hearts"><canvas class="m"></canvas><canvas class="m"></canvas><canvas class="m"></canvas><canvas class="m"></canvas></div>
+<div id="end"><p class="big" style="font-size:38px">Просто хотел оставить тебе немного тепла ❤️</p><p>Ты действительно особенный человек.</p></div></section>
+<section id="s5"><h2>Воспоминания</h2>
+<h3>Ты</h3><div class="ph"><figure><img src="foto/ona1.jpg" alt="положи foto/ona1.jpg"><figcaption>сердечко</figcaption></figure>
+<figure><img src="foto/ona2.jpg" alt="положи foto/ona2.jpg"><figcaption>ляшки вкусняшки (хочу жмякнуть ну и сердечко тоже бы хотел )</figcaption></figure>
+<figure><img src="foto/ona3.jpg" alt="положи foto/ona3.jpg"><figcaption>бл как описать та её ну пусть будут сиси</figcaption></figure>
+</div><h3>Я</h3><div class="ph"><figure><img src="foto/ya1.jpg" alt="положи foto/ya1.jpg"><figcaption>тут я в кепочке и усиках</figcaption></figure>
+<figure><img src="foto/ya2.jpg" alt="положи foto/ya2.jpg"><figcaption>фотки с полотенцем</figcaption></figure>
+<figure><img src="foto/ya3.jpg" alt="положи foto/ya3.jpg"><figcaption>фоточка уже в одежде хехех</figcaption></figure>
+</div></section>
+<div id="lb"><img alt=""></div>
+<p style="text-align:center;margin-top:30px"><button id="home">⌂ На главную</button></p>
+</main>
+<div id="player"><button id="play" aria-label="Играть или пауза">▶</button><div class="eq"><b></b><b></b><b></b></div><span id="track">Miyagi — «По уши в тебя влюблён»</span><input id="vol" type="range" min="0" max="1" step=".01" value=".5" aria-label="Громкость"><button id="calm">✨ эффекты</button><audio id="au" loop preload="auto"></audio></div>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],rnd=(a,b)=>a+Math.random()*(b-a),sleep=t=>new Promise(r=>setTimeout(r,t));
+const cv=$('#fx'),g=cv.getContext('2d'),big=$('#big'),minis=$$('.m'),small=innerWidth<700;
+let W,H,tab=0,calm=false,mx=0,my=0,t0=0,angle=0,drag=null,timers=[],F=[];
+function fit(c){const d=Math.min(devicePixelRatio||1,2),w=c.clientWidth,h=c.clientHeight,x=c.getContext('2d');if(c.width!=Math.round(w*d)||c.height!=Math.round(h*d)){c.width=w*d;c.height=h*d}x.setTransform(d,0,0,d,0,0);x.clearRect(0,0,w,h);return[x,w,h]}
+// фон: у каждой вкладки свои частицы
+const TH=[['♥','#ff6f91',-1],['✦','#e8c47a',-.4],['●','#ff3355',-.5],['✿','#f3a6b8',.8],['✧','#fff1d6',-.2],['♡','#ffb3c6',-.6]];
+const B=Array.from({length:small?30:65},()=>({x:Math.random(),y:Math.random(),z:rnd(.3,1),s:rnd(9,24)}));
+function burst(x,y,n=30){if(calm)return;for(let i=0;i<n;i++)F.push({x,y,vx:rnd(-3,3),vy:rnd(-4,2),l:1,s:rnd(9,20),c:Math.random()<.7?'#ff4d75':'#e8c47a'})}
+// большое 3D-сердце
+const P=Array.from({length:small?450:900},(_,i)=>{const t=rnd(0,6.283),r=i%3?1-rnd(0,.07):Math.sqrt(Math.random());return{x:16*Math.sin(t)**3*r,y:-(13*Math.cos(t)-5*Math.cos(2*t)-2*Math.cos(3*t)-Math.cos(4*t))*r,z:rnd(-5,5)*(1.1-r*r),a:rnd(-.5,.5),b:rnd(-.5,.5)}});
+function drawBig(now){const[x,w,h]=fit(big),s=(now-t0)/1000,c=s%10;let k=c<3?c/3:c<8?1:1-(c-8)/2;k=k*k*(3-2*k);
+const beat=1+.06*Math.max(0,Math.sin(s*5))**3,sc=Math.min(w,h)/38*beat,a=angle+Math.sin(s*.6)*.35,co=Math.cos(a),si=Math.sin(a);
+x.globalCompositeOperation='lighter';P.forEach((p,i)=>{const X=p.x*co-p.z*si,Z=p.x*si+p.z*co,q=45/(45+Z);
+const px=w/2+p.a*w*(1-k)+X*sc*q*k,py=h/2+p.b*h*(1-k)+p.y*sc*q*k;x.fillStyle=i%11?(i%2?'#ff2d5f':'#ff7d9d'):'#ffe2a8';x.globalAlpha=.75;x.fillRect(px,py,2.4*q,2.4*q)})}
+// четыре маленьких сердца
+function shape(x){x.beginPath();x.moveTo(75,118);x.bezierCurveTo(5,75,27,18,75,52);x.bezierCurveTo(123,18,145,75,75,118)}
+let flames=[];
+function drawMini(c,i,now){const[x]=fit(c);c.hit=(c.hit||0)*.92;const s=1+(calm?0:.07*Math.max(0,Math.sin(now/180))**3)+c.hit*.25;
+x.translate(75,75);x.scale(s,s);x.translate(-75,-75);x.shadowColor=i==2?'#ff8a00':'#ff2d5f';x.shadowBlur=16+c.hit*30;
+if(i==2){if(flames.length<45)flames.push({x:rnd(38,112),y:rnd(60,90),l:1});flames.forEach(f=>{f.y-=1.3;f.l-=.022;x.globalAlpha=Math.max(f.l,0);x.fillStyle=f.l>.5?'#ffb020':'#ff3b1f';x.beginPath();x.arc(f.x,f.y,8*Math.max(f.l,0),0,7);x.fill()});flames=flames.filter(f=>f.l>0);x.globalAlpha=1}
+if(i==3){x.fillStyle='#ffe2a8';x.font='13px serif';x.textAlign='center';for(let n=0;n<34;n++){const t=n/34*6.283;x.globalAlpha=.6+.4*Math.sin(now/250+n);x.fillText('✦',75+16*Math.sin(t)**3*3.5,75-(13*Math.cos(t)-5*Math.cos(2*t)-2*Math.cos(3*t)-Math.cos(4*t))*3.5)}return}
+x.fillStyle=i==2?'#ff5a1f':'#d31336';shape(x);x.fill();
+if(i==1){const a=(now/12)%290-20,y=115-a*.5;x.strokeStyle=x.fillStyle='#e8c47a';x.lineWidth=3;x.beginPath();x.moveTo(a-80,y+40);x.lineTo(a,y);x.moveTo(a-80,y+40);x.lineTo(a-80,y+29);x.moveTo(a-80,y+40);x.lineTo(a-68,y+42);x.stroke();x.beginPath();x.moveTo(a+6,y-3);x.lineTo(a-11,y-3);x.lineTo(a-4,y+11);x.fill()}}
+function loop(now){requestAnimationFrame(loop);[,W,H]=fit(cv);const[gl,col,dir]=TH[tab];
+if(!calm){g.fillStyle=col;B.forEach((p,i)=>{p.y=(p.y+dir*p.z*.0009+1)%1;g.globalAlpha=gl=='●'?.15:p.z*.55;g.font=p.s*p.z*(gl=='●'?3:1)+'px serif';g.fillText(gl,p.x*W+Math.sin(now/1500+i)*14+mx*p.z*25,p.y*H+my*p.z*25-scrollY*p.z*.03)})}
+F=F.filter(f=>(f.l-=.02)>0);F.forEach(f=>{f.x+=f.vx;f.y+=f.vy;f.vy+=.05;g.globalAlpha=f.l;g.fillStyle=f.c;g.font=f.s*f.l+'px serif';g.fillText('♥',f.x,f.y)});g.globalAlpha=1;
+if(tab==4){drawBig(now);minis.forEach((c,i)=>c.classList.contains('v')&&drawMini(c,i,now))}}
+function go(i){tab=i;$$('section').forEach((s,n)=>s.classList.toggle('on',n==i));$$('.tab').forEach((b,n)=>b.classList.toggle('act',n==i));scrollTo(0,0);burst(W/2,120,25);
+timers.forEach(clearTimeout);timers=[];$('#veil').className='';
+if(i==4){t0=performance.now();minis.concat($('#end')).forEach((e,n)=>{e.classList.remove('v');timers.push(setTimeout(()=>e.classList.add('v'),calm?0:4000+n*1500))});if(!calm)$('#veil').className='go'}}
+$$('.tab').forEach((b,i)=>b.onclick=()=>go(i));$('#home').onclick=()=>go(0);
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const el=e.target;el.classList.add('v');io.unobserve(el);if(el.matches('.big'))setTimeout(()=>{const r=el.getBoundingClientRect();burst(W/2,r.top+r.height/2,80)},700)}),{threshold:.3});
+$$('.r').forEach((e,i)=>{e.style.transitionDelay=(i%6)*.2+'s';io.observe(e)});
+const au=$('#au'),pl=$('#player'),play=()=>au.play().catch(()=>{});
+au.onplay=()=>{pl.classList.add('playing');$('#play').textContent='⏸'};au.onpause=()=>{pl.classList.remove('playing');$('#play').textContent='▶'};
+au.onerror=()=>$('#track').textContent='Нет файла song.mp3';au.volume=.5;au.src='song.mp3';
+$('#play').onclick=()=>au.paused?play():au.pause();$('#vol').oninput=e=>au.volume=e.target.value;
+$('#calm').onclick=()=>{calm=!calm;F=[];document.body.classList.toggle('calm',calm);$('#calm').textContent=calm?'✨ выкл':'✨ эффекты'};
+const ps=$$('#type p');let skip=false;
+async function type(){const full=ps.map(p=>p.textContent);ps.forEach(p=>{p.style.minHeight=p.offsetHeight+'px';p.textContent=''});
+for(let i=0;i<ps.length;i++){ps[i].classList.add('cur');for(const ch of full[i]){ps[i].textContent+=ch;if(!skip)await sleep(40)}ps[i].classList.remove('cur');if(!skip)await sleep(450)}$('#s0').classList.add('done')}
+$('#type').onclick=()=>skip=true;
+$('#open').onclick=()=>{$('#load').classList.add('out');play();type()};
+big.onpointerdown=e=>drag=e.clientX;addEventListener('pointerup',()=>drag=null);addEventListener('pointercancel',()=>drag=null);
+addEventListener('pointermove',e=>{mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5;if(drag!==null){angle+=(e.clientX-drag)/90;drag=e.clientX}
+if(!calm&&e.pointerType=='mouse'&&Math.random()<.35)F.push({x:e.clientX,y:e.clientY,vx:rnd(-.5,.5),vy:0,l:.6,s:16,c:'#ffb3c6'})});
+minis.forEach(c=>c.onclick=()=>{c.hit=1;const r=c.getBoundingClientRect();burst(r.left+75,r.top+75,35)});
+$$('figure img').forEach(i=>i.onclick=()=>{$('#lb img').src=i.src;$('#lb').classList.add('on')});$('#lb').onclick=()=>$('#lb').classList.remove('on');
+requestAnimationFrame(loop);
+</script></body></html>
